@@ -1,7 +1,7 @@
 {
  "$schema": "https://docs.page/schema.json",
- "name": "Guías de datos de vivienda: Uruguay (30 estudios de Aptología)",
- "description": "30 estudios abiertos de vivienda en Uruguay (Aptología, CC BY 4.0)",
+ "name": "Guías de datos de vivienda: Italia (38 estudios de Aptología)",
+ "description": "38 estudios abiertos de vivienda en Italia (Aptología, CC BY 4.0)",
  "social": {
   "github": "elbroker/aptologia-guias-uruguay-eaf00"
  },
